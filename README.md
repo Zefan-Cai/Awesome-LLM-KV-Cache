@@ -156,6 +156,7 @@ Awesome-LLM-KV-Cache: A curated list of [📙Awesome LLM KV Cache Papers with Co
 |2024.01| 🔥Transformers are Multi-State RNNs|[[pdf]](https://arxiv.org/abs/2401.06104) | [[TOVA]](https://github.com/schwartz-lab-NLP/TOVA) ![](https://img.shields.io/github/stars/schwartz-lab-NLP/TOVA.svg?style=social)| ⭐️⭐️ |
 |2024.04| 🔥[**Retrieval Head**] Retrieval Head Mechanistically Explains Long-Context Factuality|[[pdf]](https://arxiv.org/abs/2404.15574) | [[Retrieval_Head]](https://github.com/nightdessert/Retrieval_Head) ![](https://img.shields.io/github/stars/nightdessert/Retrieval_Head.svg?style=social)| ⭐️⭐️⭐️ ||
 |2024.04| 🔥[**Massive Activations**] Massive Activations in Large Language Models|[[pdf]](https://arxiv.org/pdf/2402.17762) | [[Massive Activation]](https://github.com/locuslab/massive-activations) ![](https://img.shields.io/github/stars/locuslab/massive-activations.svg?style=social)| ⭐️⭐️⭐️ ||
+|2025.02| Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals|[[pdf]](https://arxiv.org/pdf/2502.01025) | [[when-to-stop]](https://github.com/ruoyuxie/when-to-stop) ![](https://img.shields.io/github/stars/ruoyuxie/when-to-stop.svg?style=social)| ⭐️ |NeurIPS 2025|
 
 ### Systems ([©️back👆🏻](#paperlist))  
 <div id="Systems"></div>  
