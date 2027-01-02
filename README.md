@@ -115,6 +115,7 @@ Awesome-LLM-KV-Cache: A curated list of [📙Awesome LLM KV Cache Papers with Co
 |2024.05| 🔥🔥🔥[**MiniCache**] MiniCache: KV Cache Compression in Depth Dimension for Large Language Models|[[pdf]](https://arxiv.org/abs/2405.14366) | | ⭐️⭐️⭐️ ||
 |2024.06| 🔥[**MLKV**] MLKV: Multi-Layer Key-Value Heads for Memory Efficient Transformer Decoding|[[pdf]](https://arxiv.org/abs/2406.09297) | [[pythia-mlkv]](https://github.com/zaydzuhri/pythia-mlkv) ![](https://img.shields.io/github/stars/zaydzuhri/pythia-mlkv.svg?style=social)| ⭐️⭐️ ||
 |2026.11| [**TALA**] Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents|[[pdf]](https://arxiv.org/abs/2611.39694) | [[TALA]](https://github.com/ddshif/TALA) | | Shares a token-derived base latent across layers and recursions, with compact stage-specific KV latents. |
+|2026.12| 🔥🔥🔥 [**LastKV**] The Last Layer's KV Cache: Unified 1-Layer Shared KV Cache for 3D, Video DiT, and 1M-Context LLMs/VLMs |[[Blog]](https://zefancai.com/en/blog/lastkv/) | [[LastKV]](https://github.com/Zefan-Cai/LastKV) ![](https://img.shields.io/github/stars/Zefan-Cai/LastKV.svg?style=social)| ⭐️⭐️⭐️ |Post-training & from-scratch N->1 global KV sharing (-90% KV, 6x 128K concurrency, 1M on 1xH100)|
 
 ### KV Cache Quantization ([©️back👆🏻](#paperlist))  
 <div id="KV-Cache-Quantization"></div>  
