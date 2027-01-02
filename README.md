@@ -102,6 +102,7 @@ Awesome-LLM-KV-Cache: A curated list of [📙Awesome LLM KV Cache Papers with Co
 |2025.06|  RetroInfer: A Vector-Storage Approach for Scalable Long-Context LLM Inference|[[pdf]](https://arxiv.org/abs/2505.02922) | [RetrievalAttention](https://github.com/microsoft/RetrievalAttention) | ⭐️⭐️ ||
 |2025.12|  FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference|[[pdf]](https://arxiv.org/abs/2505.13109) | | ⭐️ ||
 |2026.12|  [**StrideKV**] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache|[[pdf]](https://arxiv.org/abs/2612.35527) | [[StrideKV]](https://github.com/iPPLab/StrideKV) ![](https://img.shields.io/github/stars/iPPLab/StrideKV.svg?style=social)| ⭐️ |Batch-synchronized periodic reuse of retrieved KV cache under CPU offloading|
+|2026.12|  [**ROLM**] Read Once, Loop Many: Fast Long-Context Decoding for Looped Language Models|[[pdf]](https://arxiv.org/abs/2612.46794) | [[ROLM]](https://github.com/ZhixuDu/ROLM) ![](https://img.shields.io/github/stars/ZhixuDu/ROLM.svg?style=social)| ⭐️ |Per-loop chunk routing for looped LMs: re-reads only the top context chunk in most loops|
 
 ### Cross-Layer KV Cache Utilization ([©️back👆🏻](#paperlist))
 <div id="Cross-Layer-KV-Cache-Utilization"></div>
